@@ -9,10 +9,10 @@ CinemAddict is a clone of GoodReads for movies. Overall, users can create an acc
 
 ### Structure
 
-Back end
+#### Back end
 The app was built in JavaScript, using Express for the backend and a postgreSQL database to store data. The backend utilizes some API requests with RESTful endpoints, as well as traditional HTML requests. 
 
-Front end
+#### Front end
 The front end is built using JavaScript, Pug templates for HTML, and CSS.
 
 ### Features
@@ -32,9 +32,9 @@ Each user has 2 built in lists, 'Watched' and 'To Watch'. They also have the abi
 
 ### Future Features
 
-### Ratings
+#### Ratings
 In the future, users will be able to rate movies, as well as see how other users have rated a movie.
 
-### Tags
+#### Tags
 User will be able to sort for movies based on tags, such as genre or user rating.
 
