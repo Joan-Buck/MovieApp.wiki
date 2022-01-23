@@ -19,12 +19,12 @@
 ## 4. Movie Watch List 
 * Logged in users can create custom watch lists
 * Logged in users will have pre-determined watch lists (can not delete)
- > > * Pre-made shelf named “Watched” and “Not-to-watch”
+ > > * Pre-made shelf named “Watched” and “To Watch”
 * Logged in users can remove individual movies on watch lists
 * Logged in users can delete movie lists
 ## 5. Text Reviews 
-* Logged in users can write reviews on BadMovies
-* Logged in users can edit and delete their reviews on BadMovies
+* Logged in users can write reviews 
+* Logged in users can edit and delete their reviews
 * All users can read movie reviews
 ## 6. Production README
 * Brief explanation of what the app is and does.
@@ -43,9 +43,8 @@
 * All users can view movie ratings
 * All users have access to view the worst rated to most decent movies
 ## 2. Watch Status
-* Logged in users can add, update, or delete their watch status from movies from 3 pre-determined drop down values: to watch, watched, currently watching
-* Logged in users may add to a not-to-watch list that can be viewed by other users(?)
-* Logged in user can add a customized status to their movie, in addition to the 3 in the drop down
+* Logged in users can add, update, or delete their watch status from movies from pre-determined drop down values: to watch, watched
+* Logged in user can add a customized status to their movie, in addition to the pre-determined drop down values
 * Logged in users can view their watching activity
 ## 3. Search across multiple models
 ## 4. Tags
