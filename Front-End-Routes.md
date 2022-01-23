@@ -27,12 +27,9 @@
     * GET /my-lists
 
 ## /my-lists/:id
-### This page displays a user's specific movie list
+### This page displays a user's specific movie list so a user can view their lists or delete a list
     * GET /my-lists/:id
-
-### API Routes: A logged in user can add a movie to or delete a movie from a movie list without causing the page to refresh
-    * POST /api/my-lists/:id
-    * DELETE /api/my-lists/:id
+    * POST /my-lists/:id/delete
   
 ## /my-lists/new
 ### This page displays movie lists so a user can add a new movie list
